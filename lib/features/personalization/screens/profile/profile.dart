@@ -1,0 +1,117 @@
+import 'package:ecommerce_fixed/features/personalization/screens/profile/widgets/change_name.dart';
+import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
+import 'package:ecommerce_fixed/common/widgets/images/circular_image.dart';
+import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
+import 'package:ecommerce_fixed/features/personalization/controllers/user_controller.dart';
+import 'package:ecommerce_fixed/features/personalization/screens/profile/widgets/profile_menu.dart';
+import 'package:ecommerce_fixed/shimmer.dart';
+import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
+import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:iconsax/iconsax.dart';
+
+class ProfileScreen extends StatelessWidget {
+  const ProfileScreen({super.key});
+  @override
+  Widget build(BuildContext context) {
+    final controller = UserController.instance;
+    return Scaffold(
+      appBar: const MyAppBar(
+        showBackArrow: true,
+        title: Text('Profile'),
+      ),
+      // -- Body
+      body: SingleChildScrollView(
+        child: Padding(
+            padding: const EdgeInsets.all(AppSizes.defaultSpace),
+            child: Column(
+              children: [
+                // Profile Picture
+                SizedBox(
+                  width: double.infinity,
+                  child: Column(
+                    children: [
+                      Obx(() {
+                        final networkImage =
+                            controller.user.value.profilePicture;
+                        final image = networkImage.isNotEmpty
+                            ? networkImage
+                            : AppImages.user;
+                        return controller.imageUploading.value 
+                        ? const AppShimmerEffect(width: 80, height: 80, radius: 80)
+                        : AppCircularImage(
+                            image: image, width: 80, height: 80, isNetworkImage: networkImage.isNotEmpty);                         
+                      }),
+                      TextButton(
+                          onPressed: () => controller.uploadUserProfilePicture,
+                          child: const Text('Change Profile Picture')),
+                    ],
+                  ),
+                ),
+
+                // Details
+                const SizedBox(height: AppSizes.spaceBtwItems / 2),
+                const Divider(),
+                const SizedBox(height: AppSizes.spaceBtwItems),
+
+                // Heading Profile Info
+                const AppSectionHeading(
+                    title: 'Profile Information', showActionButton: false),
+                const SizedBox(height: AppSizes.spaceBtwItems),
+
+                AppProfileMenu(
+                    title: 'Name',
+                    value: controller.user.value.fullName,
+                    onPressed: () => Get.to(() => const ChangeName())),
+                AppProfileMenu(
+                    title: 'Username',
+                    value: controller.user.value.username,
+                    onPressed: () {}),
+
+                const SizedBox(height: AppSizes.spaceBtwItems),
+                const Divider(),
+                const SizedBox(height: AppSizes.spaceBtwItems),
+
+                // Heading Personal Info
+                const AppSectionHeading(
+                    title: 'Personal Information', showActionButton: false),
+                const SizedBox(height: AppSizes.spaceBtwItems),
+
+                AppProfileMenu(
+                    title: 'User ID',
+                    value: controller.user.value.id,
+                    icon: Iconsax.copy,
+                    onPressed: () {}),
+                AppProfileMenu(
+                    title: 'E-mail',
+                    value: controller.user.value.email,
+                    onPressed: () {}),
+                AppProfileMenu(
+                    title: 'Phone Number',
+                    value: controller.user.value.phoneNumber,
+                    onPressed: () {}),
+                AppProfileMenu(
+                    title: 'Gender', value: 'Male', onPressed: () {}),
+                AppProfileMenu(
+                    title: 'Date of Birth',
+                    value: '30 Nov 2004',
+                    onPressed: () {}),
+                const Divider(),
+                const SizedBox(height: AppSizes.spaceBtwItems),
+
+                Center(
+                  child: TextButton(
+                    onPressed: () => controller.deleteAccountWarningPopup(),
+                    child: const Text(
+                      'Delete Account',
+                      style: TextStyle(color: Colors.red),
+                    ),
+                  ),
+                ),
+              ],
+            )),
+      ),
+    );
+  }
+}
