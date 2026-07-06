@@ -1,6 +1,6 @@
-import 'package:ecommerce_fixed/common/widgets/image_text_widgets/vertical_image_text.dart';
-import 'package:ecommerce_fixed/features/shop/screens/sub_category/sub_categories.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
+import 'package:buyit_app/common/widgets/image_text_widgets/vertical_image_text.dart';
+import 'package:buyit_app/features/shop/screens/sub_category/sub_categories.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

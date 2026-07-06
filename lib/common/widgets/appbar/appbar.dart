@@ -1,7 +1,7 @@
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/device/device_utility.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/device/device_utility.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
@@ -32,9 +32,8 @@ class MyAppBar extends StatelessWidget implements PreferredSizeWidget {
         leading: showBackArrow
             ? IconButton(
                 onPressed: () => Get.back(),
-                icon: Icon(
-                  Iconsax.arrow_left, 
-                  color: dark ? AppColors.white : AppColors.dark))
+                icon: Icon(Iconsax.arrow_left,
+                    color: dark ? AppColors.white : AppColors.dark))
             : leadingIcon != null
                 ? IconButton(
                     onPressed: leadingOnPressed, icon: Icon(leadingIcon))

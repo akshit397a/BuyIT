@@ -1,6 +1,6 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/common/widgets/products/sortable/sortable_products.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/common/widgets/products/sortable/sortable_products.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 
 class AllProducts extends StatelessWidget {
@@ -21,5 +21,3 @@ class AllProducts extends StatelessWidget {
     );
   }
 }
-
-

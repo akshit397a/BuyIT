@@ -1,7 +1,7 @@
-import 'package:ecommerce_fixed/features/authentication/controllers/forget_password/forget_password_controller.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
-import 'package:ecommerce_fixed/utils/validators/validation.dart';
+import 'package:buyit_app/features/authentication/controllers/forget_password/forget_password_controller.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
+import 'package:buyit_app/utils/validators/validation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';

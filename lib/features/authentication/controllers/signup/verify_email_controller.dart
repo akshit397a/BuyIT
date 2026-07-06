@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:ecommerce_fixed/common/widgets/success_screen/success_screen.dart';
-import 'package:ecommerce_fixed/data/repositories/authentication/authentication_repository.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
-import 'package:ecommerce_fixed/utils/popups/loaders.dart';
+import 'package:buyit_app/common/widgets/success_screen/success_screen.dart';
+import 'package:buyit_app/data/repositories/authentication/authentication_repository.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
+import 'package:buyit_app/utils/popups/loaders.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:get/get.dart';
 
@@ -59,14 +59,13 @@ class VerifyEmailController extends GetxController {
     final currentUser = FirebaseAuth.instance.currentUser;
     if (currentUser != null && currentUser.emailVerified) {
       Get.off(
-            () => SuccessScreen(
-              image: AppImages.successfullyRegisterAnimation,
-              title: AppTexts.yourAccountCreatedTitle,
-              subTitle: AppTexts.yourAccountCreatedSubTitle,
-              onPressed: () =>
-                  AuthenticationRepository.instance.screenRedirect(),
-            ),
-          );
+        () => SuccessScreen(
+          image: AppImages.successfullyRegisterAnimation,
+          title: AppTexts.yourAccountCreatedTitle,
+          subTitle: AppTexts.yourAccountCreatedSubTitle,
+          onPressed: () => AuthenticationRepository.instance.screenRedirect(),
+        ),
+      );
     }
   }
 }

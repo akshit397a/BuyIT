@@ -1,15 +1,15 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/common/widgets/appbar/tabbar.dart';
-import 'package:ecommerce_fixed/common/widgets/brands/brand_card.dart';
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/containers/search_container.dart';
-import 'package:ecommerce_fixed/common/widgets/layouts/grid_layout.dart';
-import 'package:ecommerce_fixed/common/widgets/products/cart/cart_menu_icon.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
-import 'package:ecommerce_fixed/features/shop/screens/brand/all_brands.dart';
-import 'package:ecommerce_fixed/features/shop/screens/store/widgets/category_tab.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/common/widgets/appbar/tabbar.dart';
+import 'package:buyit_app/common/widgets/brands/brand_card.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/containers/search_container.dart';
+import 'package:buyit_app/common/widgets/layouts/grid_layout.dart';
+import 'package:buyit_app/common/widgets/products/cart/cart_menu_icon.dart';
+import 'package:buyit_app/common/widgets/texts/section_heading.dart';
+import 'package:buyit_app/features/shop/screens/brand/all_brands.dart';
+import 'package:buyit_app/features/shop/screens/store/widgets/category_tab.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -102,4 +102,3 @@ class StoreScreen extends StatelessWidget {
     );
   }
 }
-

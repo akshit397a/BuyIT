@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/features/authentication/controllers/forget_password/forget_password_controller.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/login/login.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/features/authentication/controllers/forget_password/forget_password_controller.dart';
+import 'package:buyit_app/features/authentication/screens/login/login.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -71,7 +71,8 @@ class ResetPasswordScreen extends StatelessWidget {
               SizedBox(
                 width: double.infinity,
                 child: TextButton(
-                  onPressed: () => ForgetPasswordController.instance.resendPasswordResetEmail(email),
+                  onPressed: () => ForgetPasswordController.instance
+                      .resendPasswordResetEmail(email),
                   child: const Text(AppTexts.resendEmail),
                 ),
               ),

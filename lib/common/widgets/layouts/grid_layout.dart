@@ -1,11 +1,11 @@
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 
 class AppGridLayout extends StatelessWidget {
   const AppGridLayout({
-    super.key, 
-    required this.itemCount, 
-    this.mainAxisExtent = 288, 
+    super.key,
+    required this.itemCount,
+    this.mainAxisExtent = 288,
     required this.itemBuilder,
   });
 

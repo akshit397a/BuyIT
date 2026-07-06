@@ -1,11 +1,11 @@
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/device/device_utility.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/device/device_utility.dart';
 import 'package:flutter/material.dart';
 
 class AppRatingProgressIndicator extends StatelessWidget {
   const AppRatingProgressIndicator({
-    super.key, 
-    required this.text, 
+    super.key,
+    required this.text,
     required this.value,
   });
 

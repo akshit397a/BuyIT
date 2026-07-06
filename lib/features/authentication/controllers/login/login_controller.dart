@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/data/repositories/authentication/authentication_repository.dart';
-import 'package:ecommerce_fixed/features/personalization/controllers/user_controller.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/helpers/network_manager.dart';
-import 'package:ecommerce_fixed/utils/popups/full_screen_loader.dart';
-import 'package:ecommerce_fixed/utils/popups/loaders.dart';
+import 'package:buyit_app/data/repositories/authentication/authentication_repository.dart';
+import 'package:buyit_app/features/personalization/controllers/user_controller.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/helpers/network_manager.dart';
+import 'package:buyit_app/utils/popups/full_screen_loader.dart';
+import 'package:buyit_app/utils/popups/loaders.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
@@ -92,7 +92,6 @@ class LoginController extends GetxController {
 
       // Redirect
       AuthenticationRepository.instance.screenRedirect();
-      
     } catch (e) {
       // Remove Loader
       AppFullScreenLoader.stopLoading();

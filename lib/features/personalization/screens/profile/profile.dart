@@ -1,12 +1,12 @@
-import 'package:ecommerce_fixed/features/personalization/screens/profile/widgets/change_name.dart';
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/common/widgets/images/circular_image.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
-import 'package:ecommerce_fixed/features/personalization/controllers/user_controller.dart';
-import 'package:ecommerce_fixed/features/personalization/screens/profile/widgets/profile_menu.dart';
-import 'package:ecommerce_fixed/shimmer.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/features/personalization/screens/profile/widgets/change_name.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/common/widgets/images/circular_image.dart';
+import 'package:buyit_app/common/widgets/texts/section_heading.dart';
+import 'package:buyit_app/features/personalization/controllers/user_controller.dart';
+import 'package:buyit_app/features/personalization/screens/profile/widgets/profile_menu.dart';
+import 'package:buyit_app/shimmer.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
@@ -38,10 +38,14 @@ class ProfileScreen extends StatelessWidget {
                         final image = networkImage.isNotEmpty
                             ? networkImage
                             : AppImages.user;
-                        return controller.imageUploading.value 
-                        ? const AppShimmerEffect(width: 80, height: 80, radius: 80)
-                        : AppCircularImage(
-                            image: image, width: 80, height: 80, isNetworkImage: networkImage.isNotEmpty);                         
+                        return controller.imageUploading.value
+                            ? const AppShimmerEffect(
+                                width: 80, height: 80, radius: 80)
+                            : AppCircularImage(
+                                image: image,
+                                width: 80,
+                                height: 80,
+                                isNetworkImage: networkImage.isNotEmpty);
                       }),
                       TextButton(
                           onPressed: () => controller.uploadUserProfilePicture,

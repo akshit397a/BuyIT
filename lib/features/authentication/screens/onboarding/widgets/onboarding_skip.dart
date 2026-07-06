@@ -1,6 +1,6 @@
-import 'package:ecommerce_fixed/features/authentication/controllers/onboarding/onboarding_controller.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/device/device_utility.dart';
+import 'package:buyit_app/features/authentication/controllers/onboarding/onboarding_controller.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/device/device_utility.dart';
 import 'package:flutter/material.dart';
 
 class OnBoardingSkip extends StatelessWidget {

@@ -1,7 +1,7 @@
-import 'package:ecommerce_fixed/features/authentication/controllers/login/login_controller.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/features/authentication/controllers/login/login_controller.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

@@ -1,8 +1,8 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/features/personalization/screens/address/add_new_address.dart';
-import 'package:ecommerce_fixed/features/personalization/screens/address/widgets/single_address.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/features/personalization/screens/address/add_new_address.dart';
+import 'package:buyit_app/features/personalization/screens/address/widgets/single_address.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';

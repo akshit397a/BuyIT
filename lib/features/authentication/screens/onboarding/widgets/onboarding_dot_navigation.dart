@@ -1,10 +1,10 @@
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/device/device_utility.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/device/device_utility.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
-import 'package:ecommerce_fixed/features/authentication/controllers/onboarding/onboarding_controller.dart';
+import 'package:buyit_app/features/authentication/controllers/onboarding/onboarding_controller.dart';
 
 class OnBoardingDotNavigation extends StatelessWidget {
   const OnBoardingDotNavigation({

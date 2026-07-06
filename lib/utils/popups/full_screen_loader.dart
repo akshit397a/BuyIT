@@ -1,6 +1,6 @@
-// import 'package:ecommerce_fixed/common/widgets/loaders/animation_loader.dart';
-// import 'package:ecommerce_fixed/utils/constants/colors.dart';
-// import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+// import 'package:buyit_app/common/widgets/loaders/animation_loader.dart';
+// import 'package:buyit_app/utils/constants/colors.dart';
+// import 'package:buyit_app/utils/helpers/helper_functions.dart';
 // import 'package:flutter/material.dart';
 // import 'package:get/get.dart';
 
@@ -36,9 +36,9 @@
 //   }
 // }
 
-import 'package:ecommerce_fixed/common/widgets/loaders/animation_loader.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/loaders/animation_loader.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -57,9 +57,11 @@ class AppFullScreenLoader {
           width: double.infinity,
           height: double.infinity,
           child: Center(
-            child: SingleChildScrollView( // Add scrolling capability
+            child: SingleChildScrollView(
+              // Add scrolling capability
               child: Column(
-                mainAxisAlignment: MainAxisAlignment.center, // Align in the center
+                mainAxisAlignment:
+                    MainAxisAlignment.center, // Align in the center
                 children: [
                   AppAnimationLoaderWidget(text: text, animation: animation),
                   const SizedBox(height: 20), // Spacer for better layout
@@ -78,4 +80,3 @@ class AppFullScreenLoader {
     Navigator.of(Get.overlayContext!).pop(); // close the dialog using navigator
   }
 }
-

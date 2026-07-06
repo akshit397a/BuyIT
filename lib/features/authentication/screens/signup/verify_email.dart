@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/data/repositories/authentication/authentication_repository.dart';
-import 'package:ecommerce_fixed/features/authentication/controllers/signup/verify_email_controller.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/data/repositories/authentication/authentication_repository.dart';
+import 'package:buyit_app/features/authentication/controllers/signup/verify_email_controller.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/common/widgets/images/rounded_image.dart';
-import 'package:ecommerce_fixed/common/widgets/products/product_cards/product_card_horizontal.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/common/widgets/images/rounded_image.dart';
+import 'package:buyit_app/common/widgets/products/product_cards/product_card_horizontal.dart';
+import 'package:buyit_app/common/widgets/texts/section_heading.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 
 class SubCategoriesScreen extends StatelessWidget {
@@ -39,12 +39,15 @@ class SubCategoriesScreen extends StatelessWidget {
                     child: ListView.separated(
                       itemCount: 4,
                       scrollDirection: Axis.horizontal,
-                      separatorBuilder: (context, index) => const SizedBox(width: AppSizes.spaceBtwItems),
-                      itemBuilder: (context, index) => const AppProductCardHorizontal(),
+                      separatorBuilder: (context, index) =>
+                          const SizedBox(width: AppSizes.spaceBtwItems),
+                      itemBuilder: (context, index) =>
+                          const AppProductCardHorizontal(),
                     ),
                   ),
 
-                  AppSectionHeading(title: 'Sports Equipments', onPressed: () {}),
+                  AppSectionHeading(
+                      title: 'Sports Equipments', onPressed: () {}),
                   const SizedBox(height: AppSizes.spaceBtwItems / 2),
 
                   SizedBox(
@@ -52,8 +55,10 @@ class SubCategoriesScreen extends StatelessWidget {
                     child: ListView.separated(
                       itemCount: 4,
                       scrollDirection: Axis.horizontal,
-                      separatorBuilder: (context, index) => const SizedBox(width: AppSizes.spaceBtwItems),
-                      itemBuilder: (context, index) => const AppProductCardHorizontal(),
+                      separatorBuilder: (context, index) =>
+                          const SizedBox(width: AppSizes.spaceBtwItems),
+                      itemBuilder: (context, index) =>
+                          const AppProductCardHorizontal(),
                     ),
                   ),
                 ],

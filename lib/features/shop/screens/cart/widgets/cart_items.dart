@@ -1,14 +1,14 @@
-import 'package:ecommerce_fixed/common/widgets/products/cart/add_remove_button.dart';
-import 'package:ecommerce_fixed/common/widgets/products/cart/cart_item.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/product_price_text.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/common/widgets/products/cart/add_remove_button.dart';
+import 'package:buyit_app/common/widgets/products/cart/cart_item.dart';
+import 'package:buyit_app/common/widgets/texts/product_price_text.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 
 class AppCartItems extends StatelessWidget {
   const AppCartItems({
-    super.key, 
+    super.key,
     this.showAddRemoveButtons = true,
-    });
+  });
 
   final bool showAddRemoveButtons;
 
@@ -23,30 +23,30 @@ class AppCartItems extends StatelessWidget {
         children: [
           // Cart Item
           const AppCartItem(),
-          if(showAddRemoveButtons)
-          const SizedBox(height: AppSizes.spaceBtwItems),
+          if (showAddRemoveButtons)
+            const SizedBox(height: AppSizes.spaceBtwItems),
 
           //  Add Remove Button Row with total Price
-          if(showAddRemoveButtons)
-          const Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Row(
-                children: [
-                  // Extra Space
-                  SizedBox(width: 70),
+          if (showAddRemoveButtons)
+            const Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Row(
+                  children: [
+                    // Extra Space
+                    SizedBox(width: 70),
 
-                  // Add Remove Buttons
-                  AppProductQuantityWithAddRemoveButton(),
-                ],
-              ),
+                    // Add Remove Buttons
+                    AppProductQuantityWithAddRemoveButton(),
+                  ],
+                ),
 
-              // -- Product total price
-              AppProductPriceText(
-                price: '256',
-              ),
-            ],
-          ),
+                // -- Product total price
+                AppProductPriceText(
+                  price: '256',
+                ),
+              ],
+            ),
         ],
       ),
     );

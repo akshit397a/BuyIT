@@ -1,11 +1,11 @@
-import 'package:ecommerce_fixed/common/widgets/chips/choice_chip.dart';
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/product_price_text.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/product_tile_text.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/chips/choice_chip.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:buyit_app/common/widgets/texts/product_price_text.dart';
+import 'package:buyit_app/common/widgets/texts/product_tile_text.dart';
+import 'package:buyit_app/common/widgets/texts/section_heading.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 
 class AppProductAttributes extends StatelessWidget {
@@ -96,7 +96,7 @@ class AppProductAttributes extends StatelessWidget {
                 AppChoiceChip(
                     text: 'Yellow', selected: false, onSelected: (value) {}),
                 AppChoiceChip(
-                    text: 'Red', selected: false, onSelected: (value) {}),           
+                    text: 'Red', selected: false, onSelected: (value) {}),
               ],
             ),
           ],
@@ -110,15 +110,15 @@ class AppProductAttributes extends StatelessWidget {
               spacing: 8,
               children: [
                 AppChoiceChip(
-                text: 'EU 28', selected: true, onSelected: (value) {}),
+                    text: 'EU 28', selected: true, onSelected: (value) {}),
                 AppChoiceChip(
-                text: 'EU 32', selected: false, onSelected: (value) {}),
+                    text: 'EU 32', selected: false, onSelected: (value) {}),
                 AppChoiceChip(
-                text: 'EU 36', selected: false, onSelected: (value) {}),
+                    text: 'EU 36', selected: false, onSelected: (value) {}),
                 AppChoiceChip(
-                text: 'EU 40', selected: false, onSelected: (value) {}),
+                    text: 'EU 40', selected: false, onSelected: (value) {}),
                 AppChoiceChip(
-                text: 'EU 42', selected: false, onSelected: (value) {}),
+                    text: 'EU 42', selected: false, onSelected: (value) {}),
               ],
             )
           ],

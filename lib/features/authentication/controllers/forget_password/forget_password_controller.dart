@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/data/repositories/authentication/authentication_repository.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/password_configuration/reset_password.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/helpers/network_manager.dart';
-import 'package:ecommerce_fixed/utils/popups/full_screen_loader.dart';
-import 'package:ecommerce_fixed/utils/popups/loaders.dart';
+import 'package:buyit_app/data/repositories/authentication/authentication_repository.dart';
+import 'package:buyit_app/features/authentication/screens/password_configuration/reset_password.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/helpers/network_manager.dart';
+import 'package:buyit_app/utils/popups/full_screen_loader.dart';
+import 'package:buyit_app/utils/popups/loaders.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -68,8 +68,7 @@ class ForgetPasswordController extends GetxController {
       }
 
       // Send Email to Reset Password
-      await AuthenticationRepository.instance
-          .sendPasswordResetEmail(email);
+      await AuthenticationRepository.instance.sendPasswordResetEmail(email);
 
       // Remove Loader
       AppFullScreenLoader.stopLoading();
@@ -78,7 +77,6 @@ class ForgetPasswordController extends GetxController {
       AppLoaders.successSnackBar(
           title: 'Email Sent',
           message: 'Email Link Sent to Reset your Password'.tr);
-
     } catch (e) {
       // Remove Loader
       AppFullScreenLoader.stopLoading();

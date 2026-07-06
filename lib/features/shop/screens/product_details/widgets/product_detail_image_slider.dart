@@ -1,11 +1,11 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/curved_edges/curved_edges_widget.dart';
-import 'package:ecommerce_fixed/common/widgets/icons/circular_icon.dart';
-import 'package:ecommerce_fixed/common/widgets/images/rounded_image.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/curved_edges/curved_edges_widget.dart';
+import 'package:buyit_app/common/widgets/icons/circular_icon.dart';
+import 'package:buyit_app/common/widgets/images/rounded_image.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
 
@@ -17,7 +17,7 @@ class AppProductImageSlider extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = AppHelperFunctions.isDarkMode(context);
-    
+
     return AppCurvedEdgeWidget(
       child: Container(
         color: dark ? AppColors.darkerGrey : AppColors.light,

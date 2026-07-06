@@ -1,6 +1,6 @@
-import 'package:ecommerce_fixed/features/shop/models/category_model.dart';
-import 'package:ecommerce_fixed/utils/exceptions/firebase_exceptions.dart';
-import 'package:ecommerce_fixed/utils/exceptions/platform_exceptions.dart';
+import 'package:buyit_app/features/shop/models/category_model.dart';
+import 'package:buyit_app/utils/exceptions/firebase_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/platform_exceptions.dart';
 import 'package:flutter/services.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:get/get.dart';

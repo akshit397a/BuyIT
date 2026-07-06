@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:buyit_app/common/widgets/texts/section_heading.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 
 class AppBillingPaymentSection extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:ecommerce_fixed/features/authentication/screens/login/login.dart';
+import 'package:buyit_app/features/authentication/screens/login/login.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';

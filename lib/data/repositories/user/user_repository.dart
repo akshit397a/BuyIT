@@ -1,11 +1,11 @@
 import 'dart:io';
 
-import 'package:ecommerce_fixed/data/repositories/authentication/authentication_repository.dart';
-import 'package:ecommerce_fixed/features/personalization/models/user_model.dart';
+import 'package:buyit_app/data/repositories/authentication/authentication_repository.dart';
+import 'package:buyit_app/features/personalization/models/user_model.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:ecommerce_fixed/utils/exceptions/firebase_exceptions.dart';
-import 'package:ecommerce_fixed/utils/exceptions/format_exceptions.dart';
-import 'package:ecommerce_fixed/utils/exceptions/platform_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/firebase_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/format_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/platform_exceptions.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';

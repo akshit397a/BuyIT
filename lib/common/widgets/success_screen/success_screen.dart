@@ -1,17 +1,17 @@
-import 'package:ecommerce_fixed/common/styles/spacing_styles.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
+import 'package:buyit_app/common/styles/spacing_styles.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
 
 class SuccessScreen extends StatelessWidget {
   const SuccessScreen({
-    super.key, 
-    required this.image, 
-    required this.title, 
-    required this.subTitle, 
+    super.key,
+    required this.image,
+    required this.title,
+    required this.subTitle,
     required this.onPressed,
-    });
+  });
 
   final String image, title, subTitle;
   final VoidCallback onPressed;
@@ -25,7 +25,8 @@ class SuccessScreen extends StatelessWidget {
           child: Column(
             children: [
               // Image
-              Lottie.asset(image,
+              Lottie.asset(
+                image,
                 width: MediaQuery.of(context).size.width * 0.6,
               ),
               const SizedBox(height: AppSizes.spaceBtwSections),

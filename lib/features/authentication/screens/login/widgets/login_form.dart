@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/features/authentication/controllers/login/login_controller.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/password_configuration/forget_password.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/signup/signup.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
-import 'package:ecommerce_fixed/utils/validators/validation.dart';
+import 'package:buyit_app/features/authentication/controllers/login/login_controller.dart';
+import 'package:buyit_app/features/authentication/screens/password_configuration/forget_password.dart';
+import 'package:buyit_app/features/authentication/screens/signup/signup.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
+import 'package:buyit_app/utils/validators/validation.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
@@ -35,21 +35,24 @@ class AppLoginForm extends StatelessWidget {
             const SizedBox(height: AppSizes.spaceBtwInputFields),
 
             // Password
-          Obx(
-            () => TextFormField(
-              validator: (value) => AppValidator.validatePassword(value), 
-              controller: controller.password,
-              obscureText: controller.hidePassword.value,
-              decoration: InputDecoration(
-                labelText: AppTexts.password,
-                prefixIcon: const Icon(Iconsax.password_check),
-                suffixIcon: IconButton(
-                  onPressed: () => controller.hidePassword.value = !controller.hidePassword.value, 
-                  icon: Icon(controller.hidePassword.value ? Iconsax.eye_slash : Iconsax.eye),
+            Obx(
+              () => TextFormField(
+                validator: (value) => AppValidator.validatePassword(value),
+                controller: controller.password,
+                obscureText: controller.hidePassword.value,
+                decoration: InputDecoration(
+                  labelText: AppTexts.password,
+                  prefixIcon: const Icon(Iconsax.password_check),
+                  suffixIcon: IconButton(
+                    onPressed: () => controller.hidePassword.value =
+                        !controller.hidePassword.value,
+                    icon: Icon(controller.hidePassword.value
+                        ? Iconsax.eye_slash
+                        : Iconsax.eye),
+                  ),
                 ),
               ),
             ),
-          ),
             const SizedBox(height: AppSizes.spaceBtwInputFields / 2),
 
             // Remember Me & Forget Password
@@ -59,7 +62,11 @@ class AppLoginForm extends StatelessWidget {
                 // Remember Me
                 Row(
                   children: [
-                    Obx (()=> Checkbox(value: controller.rememberMe.value, onChanged: (value) => controller.rememberMe.value = !controller.rememberMe.value),
+                    Obx(
+                      () => Checkbox(
+                          value: controller.rememberMe.value,
+                          onChanged: (value) => controller.rememberMe.value =
+                              !controller.rememberMe.value),
                     ),
                     const Text(AppTexts.rememberMe),
                   ],

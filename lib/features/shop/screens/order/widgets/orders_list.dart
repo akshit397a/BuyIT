@@ -1,7 +1,7 @@
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
 
@@ -13,7 +13,8 @@ class AppOrderListItems extends StatelessWidget {
     return ListView.separated(
       shrinkWrap: true,
       itemCount: 3,
-      separatorBuilder: (_, __) => const SizedBox(height: AppSizes.spaceBtwItems),
+      separatorBuilder: (_, __) =>
+          const SizedBox(height: AppSizes.spaceBtwItems),
       itemBuilder: (_, index) => AppRoundedContainer(
         showBorder: true,
         padding: const EdgeInsets.all(AppSizes.md),

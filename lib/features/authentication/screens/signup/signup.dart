@@ -1,8 +1,8 @@
-import 'package:ecommerce_fixed/common/widgets/login_signup/form_divider.dart';
-import 'package:ecommerce_fixed/common/widgets/login_signup/social_buttons.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/signup/widgets/signup_form.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/constants/text_strings.dart';
+import 'package:buyit_app/common/widgets/login_signup/form_divider.dart';
+import 'package:buyit_app/common/widgets/login_signup/social_buttons.dart';
+import 'package:buyit_app/features/authentication/screens/signup/widgets/signup_form.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/constants/text_strings.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -20,28 +20,24 @@ class SignupScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               // Title
-              Text(
-                AppTexts.signUpTitle,
-                style: Theme.of(context).textTheme.headlineMedium),
-                const SizedBox(height: AppSizes.spaceBtwSections),
+              Text(AppTexts.signUpTitle,
+                  style: Theme.of(context).textTheme.headlineMedium),
+              const SizedBox(height: AppSizes.spaceBtwSections),
 
-            // Form
-            const AppSignupForm(),
-            const SizedBox(height: AppSizes.spaceBtwSections),
+              // Form
+              const AppSignupForm(),
+              const SizedBox(height: AppSizes.spaceBtwSections),
 
-            // Divider
-            AppFormDivider(dividerText: AppTexts.orSignUpWith.capitalize!),
-            const SizedBox(height: AppSizes.spaceBtwSections),
+              // Divider
+              AppFormDivider(dividerText: AppTexts.orSignUpWith.capitalize!),
+              const SizedBox(height: AppSizes.spaceBtwSections),
 
-            // Social Buttons
-            const AppSocialButtons(),
-            
+              // Social Buttons
+              const AppSocialButtons(),
             ],
           ),
-          ),
+        ),
       ),
     );
   }
 }
-
-

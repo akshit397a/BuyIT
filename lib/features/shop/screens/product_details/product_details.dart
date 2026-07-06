@@ -1,12 +1,12 @@
-import 'package:ecommerce_fixed/common/widgets/texts/section_heading.dart';
-import 'package:ecommerce_fixed/features/shop/screens/product_details/widgets/bottom_add_to_cart_widget.dart';
-import 'package:ecommerce_fixed/features/shop/screens/product_details/widgets/product_attributes.dart';
-import 'package:ecommerce_fixed/features/shop/screens/product_details/widgets/product_detail_image_slider.dart';
-import 'package:ecommerce_fixed/features/shop/screens/product_details/widgets/product_meta_data.dart';
-import 'package:ecommerce_fixed/features/shop/screens/product_details/widgets/rating_share_widget.dart';
-import 'package:ecommerce_fixed/features/shop/screens/product_reviews/product_reviews.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-//import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/texts/section_heading.dart';
+import 'package:buyit_app/features/shop/screens/product_details/widgets/bottom_add_to_cart_widget.dart';
+import 'package:buyit_app/features/shop/screens/product_details/widgets/product_attributes.dart';
+import 'package:buyit_app/features/shop/screens/product_details/widgets/product_detail_image_slider.dart';
+import 'package:buyit_app/features/shop/screens/product_details/widgets/product_meta_data.dart';
+import 'package:buyit_app/features/shop/screens/product_details/widgets/rating_share_widget.dart';
+import 'package:buyit_app/features/shop/screens/product_reviews/product_reviews.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+//import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
@@ -78,7 +78,8 @@ class ProductDetailScreen extends StatelessWidget {
                           title: 'Reviews(199)', showActionButton: false),
                       IconButton(
                           icon: const Icon(Iconsax.arrow_right_3, size: 18),
-                          onPressed: () => Get.to(() => const ProductReviewsScreen())),
+                          onPressed: () =>
+                              Get.to(() => const ProductReviewsScreen())),
                     ],
                   ),
                   const SizedBox(height: AppSizes.spaceBtwSections),

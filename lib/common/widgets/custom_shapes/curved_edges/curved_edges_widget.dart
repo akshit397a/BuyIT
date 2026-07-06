@@ -1,4 +1,4 @@
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/curved_edges/curved_edges.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/curved_edges/curved_edges.dart';
 import 'package:flutter/material.dart';
 
 class AppCurvedEdgeWidget extends StatelessWidget {
@@ -17,4 +17,3 @@ class AppCurvedEdgeWidget extends StatelessWidget {
     );
   }
 }
-

@@ -1,7 +1,7 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/features/shop/screens/cart/widgets/cart_items.dart';
-import 'package:ecommerce_fixed/features/shop/screens/checkout/checkout.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/features/shop/screens/cart/widgets/cart_items.dart';
+import 'package:buyit_app/features/shop/screens/checkout/checkout.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -24,8 +24,10 @@ class CartScreen extends StatelessWidget {
       // Checkout Button
       bottomNavigationBar: Padding(
         padding: const EdgeInsets.all(AppSizes.defaultSpace),
-        child: ElevatedButton(onPressed: () => Get.to(() => const CheckoutScreen()), child: const Text('Checkout \$256.0')),
-    ),
+        child: ElevatedButton(
+            onPressed: () => Get.to(() => const CheckoutScreen()),
+            child: const Text('Checkout \$256.0')),
+      ),
     );
   }
 }

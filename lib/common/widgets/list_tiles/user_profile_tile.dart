@@ -1,7 +1,7 @@
-import 'package:ecommerce_fixed/common/widgets/images/circular_image.dart';
-import 'package:ecommerce_fixed/features/personalization/controllers/user_controller.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
+import 'package:buyit_app/common/widgets/images/circular_image.dart';
+import 'package:buyit_app/features/personalization/controllers/user_controller.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
 

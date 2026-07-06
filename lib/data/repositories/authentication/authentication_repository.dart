@@ -1,12 +1,12 @@
-import 'package:ecommerce_fixed/data/repositories/user/user_repository.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/login/login.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/onboarding/onboarding.dart';
-import 'package:ecommerce_fixed/features/authentication/screens/signup/verify_email.dart';
-import 'package:ecommerce_fixed/navigation_menu.dart';
-import 'package:ecommerce_fixed/utils/exceptions/firebase_auth_exceptions.dart';
-import 'package:ecommerce_fixed/utils/exceptions/firebase_exceptions.dart';
-import 'package:ecommerce_fixed/utils/exceptions/format_exceptions.dart';
-import 'package:ecommerce_fixed/utils/exceptions/platform_exceptions.dart';
+import 'package:buyit_app/data/repositories/user/user_repository.dart';
+import 'package:buyit_app/features/authentication/screens/login/login.dart';
+import 'package:buyit_app/features/authentication/screens/onboarding/onboarding.dart';
+import 'package:buyit_app/features/authentication/screens/signup/verify_email.dart';
+import 'package:buyit_app/navigation_menu.dart';
+import 'package:buyit_app/utils/exceptions/firebase_auth_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/firebase_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/format_exceptions.dart';
+import 'package:buyit_app/utils/exceptions/platform_exceptions.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -207,8 +207,8 @@ class AuthenticationRepository extends GetxController {
   // DELETE USER - Remove user Auth and Firestore Account.
   Future<void> deleteAccount() async {
     try {
-    await UserRepository.instance.removeUserRecord(_auth.currentUser!.uid);
-    await _auth.currentUser?.delete();
+      await UserRepository.instance.removeUserRecord(_auth.currentUser!.uid);
+      await _auth.currentUser?.delete();
     } on FirebaseAuthException catch (e) {
       throw AppFirebaseAuthException(e.code).message;
     } on FirebaseException catch (e) {
@@ -221,4 +221,4 @@ class AuthenticationRepository extends GetxController {
       throw 'Something went wrong. Please try again';
     }
   }
-  }
+}

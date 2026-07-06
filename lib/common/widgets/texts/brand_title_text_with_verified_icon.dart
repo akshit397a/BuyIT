@@ -1,18 +1,18 @@
-import 'package:ecommerce_fixed/common/widgets/texts/brand_title_text.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/enum.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
+import 'package:buyit_app/common/widgets/texts/brand_title_text.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/enum.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
 
 class AppBrandTitleWithVerifiedIcon extends StatelessWidget {
   const AppBrandTitleWithVerifiedIcon({
-    super.key, 
-    required this.title, 
-    this.maxLines = 1, 
-    this.textColor, 
-    this.iconColor = AppColors.primary, 
-    this.textAlign = TextAlign.center, 
+    super.key,
+    required this.title,
+    this.maxLines = 1,
+    this.textColor,
+    this.iconColor = AppColors.primary,
+    this.textAlign = TextAlign.center,
     this.brandTextSize = TextSizes.small,
   });
 
@@ -37,8 +37,7 @@ class AppBrandTitleWithVerifiedIcon extends StatelessWidget {
           ),
         ),
         const SizedBox(width: AppSizes.xs),
-        Icon(Iconsax.verify5,
-            color: iconColor, size: AppSizes.iconXs),
+        Icon(Iconsax.verify5, color: iconColor, size: AppSizes.iconXs),
       ],
     );
   }

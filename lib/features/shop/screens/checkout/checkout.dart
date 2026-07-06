@@ -1,16 +1,16 @@
-import 'package:ecommerce_fixed/common/widgets/appbar/appbar.dart';
-import 'package:ecommerce_fixed/common/widgets/custom_shapes/containers/rounded_container.dart';
-import 'package:ecommerce_fixed/common/widgets/products/cart/coupon_widget.dart';
-import 'package:ecommerce_fixed/common/widgets/success_screen/success_screen.dart';
-import 'package:ecommerce_fixed/features/shop/screens/cart/widgets/cart_items.dart';
-import 'package:ecommerce_fixed/features/shop/screens/checkout/widgets/billing_address_section.dart';
-import 'package:ecommerce_fixed/features/shop/screens/checkout/widgets/billing_amount_section.dart';
-import 'package:ecommerce_fixed/features/shop/screens/checkout/widgets/billing_payment_section.dart';
-import 'package:ecommerce_fixed/navigation_menu.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/constants/image_strings.dart';
-import 'package:ecommerce_fixed/utils/constants/sizes.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/common/widgets/appbar/appbar.dart';
+import 'package:buyit_app/common/widgets/custom_shapes/containers/rounded_container.dart';
+import 'package:buyit_app/common/widgets/products/cart/coupon_widget.dart';
+import 'package:buyit_app/common/widgets/success_screen/success_screen.dart';
+import 'package:buyit_app/features/shop/screens/cart/widgets/cart_items.dart';
+import 'package:buyit_app/features/shop/screens/checkout/widgets/billing_address_section.dart';
+import 'package:buyit_app/features/shop/screens/checkout/widgets/billing_amount_section.dart';
+import 'package:buyit_app/features/shop/screens/checkout/widgets/billing_payment_section.dart';
+import 'package:buyit_app/navigation_menu.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/constants/image_strings.dart';
+import 'package:buyit_app/utils/constants/sizes.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -70,13 +70,14 @@ class CheckoutScreen extends StatelessWidget {
       bottomNavigationBar: Padding(
         padding: const EdgeInsets.all(AppSizes.defaultSpace),
         child: ElevatedButton(
-            onPressed: () => Get.to(() => SuccessScreen(
-              image: AppImages.successfulPaymentIcon,
-              title: 'Payment Success!',
-              subTitle: 'Your item will be shipped soon!',
-              onPressed: () => Get.offAll(() => const NavigationMenu()),
+            onPressed: () => Get.to(
+                  () => SuccessScreen(
+                    image: AppImages.successfulPaymentIcon,
+                    title: 'Payment Success!',
+                    subTitle: 'Your item will be shipped soon!',
+                    onPressed: () => Get.offAll(() => const NavigationMenu()),
+                  ),
                 ),
-              ),
             child: const Text('Continue Shopping')),
       ),
     );

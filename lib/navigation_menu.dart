@@ -1,9 +1,9 @@
-import 'package:ecommerce_fixed/features/personalization/screens/settings/settings.dart';
-import 'package:ecommerce_fixed/features/shop/screens/home/home.dart';
-import 'package:ecommerce_fixed/features/shop/screens/store/store.dart';
-import 'package:ecommerce_fixed/features/shop/screens/wishlist/wishlist.dart';
-import 'package:ecommerce_fixed/utils/constants/colors.dart';
-import 'package:ecommerce_fixed/utils/helpers/helper_functions.dart';
+import 'package:buyit_app/features/personalization/screens/settings/settings.dart';
+import 'package:buyit_app/features/shop/screens/home/home.dart';
+import 'package:buyit_app/features/shop/screens/store/store.dart';
+import 'package:buyit_app/features/shop/screens/wishlist/wishlist.dart';
+import 'package:buyit_app/utils/constants/colors.dart';
+import 'package:buyit_app/utils/helpers/helper_functions.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
@@ -25,8 +25,9 @@ class NavigationMenu extends StatelessWidget {
           onDestinationSelected: (index) =>
               controller.selectedIndex.value = index,
           backgroundColor: darkMode ? AppColors.black : Colors.white,
-          indicatorColor: darkMode ? AppColors.white.withOpacity(0.1) : AppColors.black.withOpacity(0.1),
-          
+          indicatorColor: darkMode
+              ? AppColors.white.withOpacity(0.1)
+              : AppColors.black.withOpacity(0.1),
           destinations: const [
             NavigationDestination(icon: Icon(Iconsax.home), label: 'Home'),
             NavigationDestination(icon: Icon(Iconsax.shop), label: 'Store'),
